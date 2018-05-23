@@ -10,7 +10,7 @@ Muchas personas pueden estar interesadas en una oportunidad, pero puede estar co
 
 Se pueden usar estos rangos si no se quiere poner cifras más específicas:
 * Los salarios **bajos** giran en 15-25 mil pesos al mes.
-* Los salarios **medios** se mueven un rango mas amplio de 25-25 mil pesos.
+* Los salarios **medios** se mueven un rango mas amplio de 25-35 mil pesos.
 * Los salarios **altos** están por ahi de 35-50mil pesos.
 * Los **outliers** van de 50k o más.
 
