@@ -1,0 +1,1 @@
+El canal del grupo de estudio de economía en #GDLJS
