@@ -8,6 +8,7 @@
 * [Bad Samaritans de Ha-Joon Chang](https://www.bloomsbury.com/us/bad-samaritans-9781596917385/) — Usando su estilo irreverente, Chang ataca la ortodoxia de "La Tierra es Plana" de Thomas Friedman y otros economistas liberales que argumentan que solo el capitalismo sin restricciones y comercio internacional abierto pueden sacar países de la pobreza.
 * [Talking to My Daugher About the Economy de Yanis Varoufakis](https://books.google.de/books/about/Talking_to_My_Daughter_about_the_Economy.html?id=9b8vswEACAAJ&source=kp_book_description&redir_esc=y) — "Por qué hay tanta desigualdad??" Xenia le pregunta a su padre: Yanis Varoufakis usa memorias de su infancia e historias conocias — desde Edipo y Fausto hasta Frankenstein y Matrix — para explicar todo lo que necesitas para entender porque la economía es el drama más importante de nuestros tiempos.
 * [World After Capital](https://worldaftercapital.gitbooks.io/worldaftercapital/part-one/) — Las tecnologías digitales están cambiando lo que es la escasez, necesitamos aprender como vivir en un mundo después del capital donde la única escasez es nuestra atención.
+* [Debt: The First 5000 Years de David Graeber](https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years) — Explora la relación histórica entre la deuda e instituciones sociales como el trueque, matrimonio, amistad, esclavitud, ley, religión, guerra y gobierno.
 
 ## Artículos
 
