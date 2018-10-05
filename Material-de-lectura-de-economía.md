@@ -10,6 +10,8 @@
 
 ## Artículos
 
+* [How Wall Street Works](http://www.crawfordsworld.com/rob/HEC/HEC_Unit01/How%20Wall%20Street%20Works-Notes.pdf) — Introducción al $
+
 ## Videos
 
 # Nivel Medio
