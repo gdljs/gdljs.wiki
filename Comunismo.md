@@ -1,1 +1,1 @@
-El canal del grupo de estudio de economía en #GDLJS
+El canal del grupo de estudio de economía en #GDLJS para capitalistas y comunistas por igual.
