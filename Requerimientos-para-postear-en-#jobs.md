@@ -9,9 +9,9 @@ Discusión de Rangos de Salarios:
 Muchas personas pueden estar interesadas en una oportunidad, pero puede estar condicionado al salario y prestaciones. Ser transparentes con la expectativa de salario es una buena forma de manejar las expectativas de los aplicantes para evitar perder tiempo persiguiendo "dead ends".
 
 Se pueden usar estos rangos si no se quiere poner cifras más específicas:
-* Los salarios **bajos** giran en 15-25 mil pesos al mes.
-* Los salarios **medios** se mueven un rango mas amplio de 25-40 mil pesos.
-* Los salarios **altos** están por ahi de 40-60mil pesos.
-* Los **outliers** van de 60k o más.
+* Los salarios **bajos** giran en 15-30 mil pesos al mes.
+* Los salarios **medios** se mueven un rango mas amplio de 30-50 mil pesos.
+* Los salarios **altos** están por ahi de 50-70mil pesos.
+* Los **outliers** van de 70k o más.
 
 Estos rangos son subjetivos, cada rango tiene sus méritos y todo en esta vida requiere su esfuerzo.
