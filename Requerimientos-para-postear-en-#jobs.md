@@ -2,7 +2,12 @@ Un **requerimiento** a las personas que quieran promover posiciones laborales en
 
 Describir a la empresa y tipo de trabajo:
 
-Es importante saber cual es el objetivo de la posición y que clase de requerimientos se espera del aplicante tanto como a lo que se dedica la empresa. Hoy en día hay mucha demanda de desarrolladores, por lo que esperar experiencia en cierto lenguaje o tecnología no es suficiente para destacar en el interés de la mayoría (que tienen opciones). Si tu objetivo es encontrar profesionales de calidad, es importante brindar mas información para pasar el "bullshit checker".
+Es importante saber:
+- 🏭: A que se dedica la empresa, y el mercado que ataca.
+- 👩‍💻: Cuál es el objetivo de la posición y que clase de requerimientos se espera del aplicante.
+- 👩‍🔬: Si hay un path de carrera (quizás no aplica a freelance o algunos casos contractor)
+
+Hoy en día hay mucha demanda de desarrolladores, por lo que esperar experiencia en cierto lenguaje o tecnología no es suficiente para destacar en el interés de la mayoría (que tienen opciones). Si tu objetivo es encontrar profesionales de calidad, es importante brindar mas información para pasar el "bullshit checker".
 
 Discusión de Rangos de Salarios:
 
