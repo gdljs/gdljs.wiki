@@ -21,3 +21,6 @@ Se pueden usar estos rangos si no se quiere poner cifras más específicas:
 * Los **outliers** van de 80k o más.
 
 Estos rangos son subjetivos, cada rango tiene sus méritos y todo en esta vida requiere su esfuerzo.
+
+### Buenos Ejemplos:
+![example one](https://i.imgur.com/BvZkWLL.png)
