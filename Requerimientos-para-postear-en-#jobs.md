@@ -22,5 +22,5 @@ Se pueden usar estos rangos si no se quiere poner cifras más específicas:
 
 Estos rangos son subjetivos, cada rango tiene sus méritos y todo en esta vida requiere su esfuerzo.
 
-### Buenos Ejemplos:
+### Buen Ejemplo:
 ![example one](https://i.imgur.com/BvZkWLL.png)
